@@ -1,10 +1,10 @@
 # Breast Cancer Detection Model
 
-A machine learning model for breast cancer detection.
+A Deep learning model for breast cancer detection.
 
 ## Overview
 
-This project implements a machine learning solution for detecting breast cancer from medical data.
+This project implements a Deep learning solution for detecting breast cancer from medical data.
 
 ## Getting Started
 
